@@ -66,13 +66,13 @@
 
 Escape was founded in 2020 after one of our co-founders experienced a cyberattack and saw firsthand how vulnerable exposed APIs can be. Driven by a belief in the power of AI to transform cybersecurity, we built a platform that emulates hacker behavior to identify vulnerabilities before they can be exploited. Escape is a DAST (Dynamic Application Security Testing) platform that helps you document all your APIs, detect complex business logic flaws across modern applications like APIs, SPAs, and Microservices, and seamlessly integrate security into your CI/CD pipeline.
 
-**Areas:** Platform · Security
+**Areas:** Platform · Security · DAST · API · Automation
 
 ## Escape on APIs.io
 
 Everything profiled for Escape is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/escape/](https://apis.io/providers/escape/)** — or go straight to one of the APIs or properties below.
 
-### APIs (20)
+### APIs (30)
 
 - [Escape Asm API](https://apis.io/apis/escape/escape-asm-api/) — Attack Surface Management Trigger and manage ASM discovery scans on your attack surface. See [our…
 - [Escape Assets API](https://apis.io/apis/escape/escape-assets-api/) — Manage every discovered Assets. The public API provide basic CRUDs operations for all available assets. See [our…
@@ -93,6 +93,16 @@ Everything profiled for Escape is published on APIs.io rather than in this repos
 - [Escape Upload API](https://apis.io/apis/escape/escape-upload-api/) — Upload helper for Escape Platform. The public API provides endpoints to upload files to the platform.
 - [Escape Users API](https://apis.io/apis/escape/escape-users-api/) — Users Management The public API provides CRUDs operations to manage users.
 - [Escape Workflows API](https://apis.io/apis/escape/escape-workflows-api/) — Workflows Management The public API provides CRUDs operations to manage workflows.
+- [Escape AI Chats API](https://apis.io/apis/escape/escape-aichats-api/) — Copilot chats. Create, list and resume Copilot chats. Only the chats owned by the authenticated user are exposed.
+- [Escape Compliance API](https://apis.io/apis/escape/escape-compliance-api/) — Compliance frameworks Read compliance posture at organization, application, and scan level, and manage enabled compliance frameworks.
+- [Escape Knowledge Files API](https://apis.io/apis/escape/escape-knowledgefiles-api/) — Manage organization knowledge files. The knowledge file library gives AI pentests context about your organization. Upload files with a signed URL, list…
+- [Escape Organization Settings API](https://apis.io/apis/escape/escape-organizationsettings-api/) — Organization settings. Manage organization-wide settings: issue SLA policy, AI system prompt, project propagation and scoped webhook export. Scan kill…
+- [Escape Regression Tests API](https://apis.io/apis/escape/escape-regressiontests-api/) — Manage regression tests. Create regression tests from a source report, run them, and track their history. A regression test re-validates a finding against…
+- [Escape Retests API](https://apis.io/apis/escape/escape-retests-api/) — A Retest is a scan that re-validates selected issues on a DAST or AI pentest profile. Start a retest with explicit issue IDs or a filter, then poll status,…
+- [Escape Security Tests API](https://apis.io/apis/escape/escape-securitytests-api/) — Manage security tests. Browse the security tests Escape can run, with their organization configuration (enabled state and custom severity), scanner and…
+- [Escape Validations API](https://apis.io/apis/escape/escape-validations-api/) — Target validations. Start a validation to check that a target (asset) is reachable and in scope, then poll for status and output.
+- [Escape Vault Variables API](https://apis.io/apis/escape/escape-vaultvariables-api/) — Manage vault variables. Vault variables are secret references used by scan authentication configs. Values are write-only: they are accepted on create and…
+- [Escape Views API](https://apis.io/apis/escape/escape-views-api/) — Saved views The public API provides CRUDs operations to manage saved views and list the issues matching an issue view.
 - [Escape Custom Rules API](https://apis.io/apis/escape/escape-custom-rules-api/) — Manage your custom rules. The public API provides basic CRUDs operations to manage custom rules. See our documentation for more details.
 
 ### Published properties
@@ -137,12 +147,19 @@ Postman and Open Collection request collections.
 - [Escape Public Asm Users API](https://apis.io/collections/escape/open-escape-users-api/)
 - [Escape Public Asm Workflows API](https://apis.io/collections/escape/open-escape-workflows-api/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Escape API Rules](https://apis.io/rules/escape/escape-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Escape Authentication](https://apis.io/security/escape/escape-authentication/)
 - [Escape Domain Security](https://apis.io/security/escape/escape-domain-security/)
+- [Escape Vulnerability Disclosure](https://apis.io/security/escape/escape-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -168,25 +185,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://escape.tech/)
 - [Documentation](https://docs.escape.tech/)
+- [Getting started](https://docs.escape.tech/documentation/ai-pentesting/quickstart/)
+- [Pricing](https://escape.tech/pricing)
+- [Changelog](https://docs.escape.tech/release-notes/)
 - [Blog](https://escape.tech/blog/)
+- [Trust centre](https://trust.escape.tech/)
 - [Terms of service](https://escape.tech/terms)
 - [Privacy policy](https://escape.tech/privacy)
 - [GitHub](https://github.com/escape-technologies)
+- [Status](https://status.escape.tech/)
 
 ## API Evangelist rating
 
-**Kin Score 31.1** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 39.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.0 |
-| Contract quality | 52.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 64.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 28.9 |
+| Access clarity | 36.2 |
 
-**Agent readiness 48.1** — agent-ready (gated down from agent-native)
+**Agent readiness 52.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,22 +219,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/escape/](https://apis.io/providers/escape/).
 
