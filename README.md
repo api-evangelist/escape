@@ -72,7 +72,7 @@ Escape was founded in 2020 after one of our co-founders experienced a cyberattac
 
 Everything profiled for Escape is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/escape/](https://apis.io/providers/escape/)** — or go straight to one of the APIs or properties below.
 
-### APIs (30)
+### APIs (31)
 
 - [Escape Asm API](https://apis.io/apis/escape/escape-asm-api/) — Attack Surface Management Trigger and manage ASM discovery scans on your attack surface. See [our…
 - [Escape Assets API](https://apis.io/apis/escape/escape-assets-api/) — Manage every discovered Assets. The public API provide basic CRUDs operations for all available assets. See [our…
@@ -103,6 +103,7 @@ Everything profiled for Escape is published on APIs.io rather than in this repos
 - [Escape Validations API](https://apis.io/apis/escape/escape-validations-api/) — Target validations. Start a validation to check that a target (asset) is reachable and in scope, then poll for status and output.
 - [Escape Vault Variables API](https://apis.io/apis/escape/escape-vaultvariables-api/) — Manage vault variables. Vault variables are secret references used by scan authentication configs. Values are write-only: they are accepted on create and…
 - [Escape Views API](https://apis.io/apis/escape/escape-views-api/) — Saved views The public API provides CRUDs operations to manage saved views and list the issues matching an issue view.
+- [Escape GraphQL API](https://apis.io/apis/escape/escape-graphql-api/) — GraphQL endpoint for Escape platform.
 - [Escape Custom Rules API](https://apis.io/apis/escape/escape-custom-rules-api/) — Manage your custom rules. The public API provides basic CRUDs operations to manage custom rules. See our documentation for more details.
 
 ### Published properties
